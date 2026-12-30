@@ -33,3 +33,7 @@ Como Executar
 3. Selecione o arquivo .csv estruturado conforme o modelo solicitacao_exemplo.csv.
 4. Informe a linha inicial, dê duplo clique no campo Centro Custo do ERP dentro da contagem de 5 segundos e acompanhe o lançamento pelo painel flutuante.
 Nota: Todos os arquivos e exemplos deste repositório utilizam códigos, centros de custo e quantidades fictícias para preservar a confidencialidade do ambiente corporativo.
+
+Como me encontrar
+LinkedIn: https://www.linkedin.com/in/southiagosantos-dev
+E-mail: sou.thiago.dev@gmail.com
